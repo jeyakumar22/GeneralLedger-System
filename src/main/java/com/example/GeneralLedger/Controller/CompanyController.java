@@ -26,11 +26,6 @@ public class CompanyController {
         this.companyService = companyService;
     }
 
-   /* @PostMapping("/create-company")
-    public ResponseEntity<Company> createCompany(@RequestBody Create request) {
-        Company company = companyService.createCompany(request.getName(),request );
-        return ResponseEntity.ok(company);
-    }*/
     @PostMapping("/create-company")
     public ResponseEntity<?> createCompany(@RequestBody Create req) {
         try {
